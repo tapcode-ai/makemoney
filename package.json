@@ -1,0 +1,27 @@
+{
+  "name": "makemoney",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "portfolio:build": "cd portfolio && npm run build",
+    "portfolio:dev": "cd portfolio && npm run dev",
+    "demo1:build": "cd landing-demo-1 && npm run build",
+    "demo1:dev": "cd landing-demo-1 && npm run dev",
+    "demo2:build": "cd landing-demo-2 && npm run build",
+    "demo2:dev": "cd landing-demo-2 && npm run dev",
+    "demo3:build": "cd landing-demo-3 && npm run build",
+    "demo3:dev": "cd landing-demo-3 && npm run dev"
+  },
+  "dependencies": {
+    "@types/node": "^25.8.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.5.0",
+    "next": "^14.2.35",
+    "postcss": "^8.5.14",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^6.0.3"
+  }
+}
